@@ -1,0 +1,82 @@
+.head{
+    background-image: url(header-image.png);
+    background-size: cover;
+}
+input{
+    backdrop-filter: blur(25px);
+}
+.com{
+    width: 60%;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 120px;
+
+}
+.com h1{
+    font-size: 60px;
+}
+.tn{
+    color: white;
+    padding: 20px;
+    margin-left: 100px;
+    font-size: 26px;
+    padding-left: 65px;
+}
+.black{
+    background-color: black;
+}
+#carouselExample .card:hover{
+    transform: scale(1.1);
+
+}
+.mrj{
+     color: white;
+    padding: 20px;
+    margin-left: 100px;
+    font-size: 26px;
+    padding-left: 65px
+}
+
+/* FAQ accordion Netflix style */
+.accordion-item {
+  background-color: #303030 !important;
+  color: white !important;
+  border: none !important;
+  margin-bottom: 10px;
+}
+
+.accordion-button {
+  background-color: #303030 !important;
+  color: white !important;
+  font-size: 18px;
+  padding: 20px;
+  border: none;
+}
+
+/* Remove default blue glow */
+.accordion-button:focus {
+  box-shadow: none !important;
+}
+
+/* When expanded */
+.accordion-button:not(.collapsed) {
+  background-color: #303030 !important;
+  color: white !important;
+}
+
+/* Accordion body text */
+.accordion-body {
+  background-color: #303030 !important;
+  color: white !important;
+  font-size: 16px;
+  padding: 20px;
+}
+.accordion-button::after {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3E%3Cpath d='M8 0a1 1 0 0 1 1 1v6h6a1 1 0 1 1 0 2H9v6a1 1 0 1 1-2 0V9H1a1 1 0 0 1 0-2h6V1a1 1 0 0 1 1-1z'/%3E%3C/svg%3E") !important; /* Plus icon */
+      transform: rotate(0deg) !important; /* Reset rotation for collapsed state */
+    }
+
+    .accordion-button:not(.collapsed)::after {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23212529'%3E%3Cpath d='M0 8a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H1a1 1 0 0 1-1-1z'/%3E%3C/svg%3E") !important; /* Minus icon */
+      transform: rotate(180deg) !important; /* Rotate for expanded state */
+    }
